@@ -1,6 +1,6 @@
-# Backup integrity check (private R2 candidate)
+# Backup integrity check (R2)
 
-**Private development candidate, not published and not licensed for redistribution.**  
+**MIT-licensed initial release.**  
 A small, dependency-free Python tool for checking whether files copied to a backup still match a SHA-256 manifest. It is intended for ordinary, trusted directories on removable disks or local storage.
 
 ## Quick start
@@ -20,8 +20,8 @@ Exit codes: 0 — matched/created; 1 — missing, unexpected or modified file; 2
 Use a trusted, quiescent tree under your own control. This is not a defence against a malicious concurrent filesystem actor or a forged manifest, nor a signature system, malware scanner, backup/create/restore tool, ACL audit or proof of recovery. No telemetry, network, credentials, accounts or third-party dependencies. Store a known-good manifest separately and verify a freshly restored snapshot. Paths can themselves reveal sensitive information: don't publish your manifest or real backups. For verified authenticity use your existing trusted signing/storage process.
 
 ## Maintenance proposal
-- Publish only after owner rights and independent code/security review; select a license only after ownership clearance.
+- Released under the MIT license by the rights holder. Contributions are welcome; no external independent security certification is claimed.
 - Support standard-library Python, document the JSON schema and exit codes, test on current Windows and Linux.
 - Request genuine feedback from people who actually need backup verification, triage real bug reports, maintain changelog and releases.
 - Improve stable traversal and test large trees; compare against existing checksum utilities and avoid adding redundant features.
-- Report actual maintenance and adoption, including zero if applicable. This is a new local candidate, not an established OSS project. No adoption, contributor count, users or ecosystem significance has been verified.
+- Report actual maintenance and adoption, including zero if applicable. This is a new open-source project. No external adoption or ecosystem significance has been established.
